@@ -153,7 +153,7 @@
         <span id="instance-label-separator" aria-hidden="true">·</span>
         <a
             id="instance-label-fork"
-            href="https://github.com/1sythe/cobalt"
+            href="https://github.com/lq-recov/cobalt"
             target="_blank"
             rel="noopener noreferrer"
         >

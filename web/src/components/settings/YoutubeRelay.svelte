@@ -14,7 +14,7 @@
     import SettingsToggle from "$components/buttons/SettingsToggle.svelte";
     import SettingsCategory from "$components/settings/SettingsCategory.svelte";
 
-    const releasesURL = "https://github.com/1sythe/cobalt/releases?q=relay&expanded=true";
+    const releasesURL = "https://github.com/lq-recov/cobalt/releases?q=relay&expanded=true";
     const STATUS_INTERVAL = 5000;
 
     // 24 random bytes as base64url, accepted by the api as a relay code

@@ -21,7 +21,7 @@ Only your own YouTube downloads use your relay. Other people on the same instanc
 ## Setup
 
 1. On your cobalt instance, open **settings > instances > youtube relay** and turn on **route youtube through my relay**. This creates your relay link. The section only appears on instances that support relays.
-2. Download the relay app for your system from the [releases page](https://github.com/1sythe/cobalt/releases?q=relay&expanded=true):
+2. Download the relay app for your system from the [releases page](https://github.com/lq-recov/cobalt/releases?q=relay&expanded=true):
 
     | System | File |
     |:-------|:-----|
